@@ -79,9 +79,17 @@ está em [docs/privacy-policy.md](docs/privacy-policy.md).
 ## Apoie o projeto
 
 O Curió é gratuito, sem anúncios e sem planos pagos. Se ele te ajuda no dia a
-dia e você quiser apoiar o desenvolvimento, pode fazer uma doação de qualquer
-valor via Pix:
+dia e você quiser apoiar o desenvolvimento, há duas formas — escolha a que
+preferir:
 
 <p align="center">
-  <a href="https://livepix.gg/curioapp"><strong>💚 Doar via LivePix → livepix.gg/curioapp</strong></a>
+  <a href="https://donate.stripe.com/3cI5kE2hbdF29JI4qpew800">
+    <img alt="Doar com cartão via Stripe" src="https://img.shields.io/badge/Cart%C3%A3o-Doar%20via%20Stripe-635BFF?style=for-the-badge&logo=stripe&logoColor=white">
+  </a>
+  &nbsp;&nbsp;
+  <img alt="Chave Pix: curioappbr@gmail.com" src="https://img.shields.io/badge/Pix-curioappbr%40gmail.com-32BCAD?style=for-the-badge&logo=pix&logoColor=white">
+</p>
+
+<p align="center">
+  <sub>💳 Cartão internacional via <a href="https://donate.stripe.com/3cI5kE2hbdF29JI4qpew800">Stripe</a> &nbsp;·&nbsp; <img src="https://img.shields.io/badge/-Pix-32BCAD?style=flat-square&logo=pix&logoColor=white" alt="Pix" height="14"> chave por e-mail: <code>curioappbr@gmail.com</code></sub>
 </p>
