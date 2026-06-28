@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Política de Privacidade — Curió</title>
+<meta name="description" content="Política de privacidade do Curió: app local-first de notas, agenda e lembretes. Sem anúncios, sem analytics, sem nuvem do desenvolvedor.">
+<style>
+  :root { color-scheme: light dark; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.65;
+    color: #1c1b22;
+    background: #f6f5f3;
+    -webkit-text-size-adjust: 100%;
+  }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 40px 22px 72px; }
+  header { border-bottom: 1px solid #e2e0da; padding-bottom: 20px; margin-bottom: 12px; }
+  h1 { font-size: 1.7rem; margin: 0 0 4px; font-weight: 700; }
+  h2 { font-size: 1.15rem; margin: 32px 0 8px; font-weight: 700; }
+  p, li { font-size: 1rem; }
+  .muted { color: #6b6a64; font-size: 0.9rem; }
+  a { color: #b8552b; }
+  code { background: #ebe9e3; padding: 1px 5px; border-radius: 4px; font-size: 0.92em; }
+  footer { margin-top: 44px; padding-top: 18px; border-top: 1px solid #e2e0da; }
+  ul { padding-left: 1.25rem; }
+  @media (prefers-color-scheme: dark) {
+    body { color: #e7e5df; background: #141318; }
+    header, footer { border-color: #2f2d36; }
+    .muted { color: #9b988f; }
+    a { color: #e88a5c; }
+    code { background: #2a2832; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <h1>Política de Privacidade — Curió</h1>
+  <p class="muted">Última atualização: 20 de maio de 2026</p>
+</header>
+
+<p>O Curió é um aplicativo pessoal de agenda e notas <strong>local-first</strong>.
+Foi feito para uso pessoal e <strong>não</strong> contém publicidade, analytics,
+SDKs de rastreamento nem serviço de nuvem operado pelo desenvolvedor.</p>
+
+<h2>Dados armazenados no dispositivo</h2>
+<p>O Curió armazena itens de agenda, tarefas, notas, configurações de lembretes,
+configurações de sincronização e metadados locais do app no dispositivo do
+usuário. Esses dados permanecem locais, a menos que o usuário ative a
+sincronização.</p>
+<p>O backup do sistema Android e a extração automática de transferência entre
+aparelhos ficam <strong>desativados</strong> para o Curió, de modo que notas,
+tarefas e configurações de sync não são copiadas intencionalmente pelo app para
+fluxos de backup ou migração do sistema operacional.</p>
+
+<h2>Sincronização opcional</h2>
+<p>Se a sincronização for ativada, o Curió envia tarefas, notas, lembretes (seu
+título, mensagem, horário e recorrência), marcadores de exclusão (tombstones) e
+metadados de sync para a URL de servidor configurada pelo próprio usuário. O
+servidor de sincronização é opcional e pode ser auto-hospedado com Docker,
+iniciado como servidor local do Windows dentro do app, ou substituído por outro
+endpoint controlado pelo usuário que implemente a mesma API.</p>
+<p>Builds de release exigem HTTPS para as URLs de sync. Builds de depuração podem
+usar HTTP simples para testes em rede local e Docker. O servidor local do Windows
+é iniciado pelo usuário, usa o mesmo token de sync e destina-se a redes locais
+pessoais confiáveis. Para HTTPS auto-hospedado, o app pode fixar (pinning) o
+certificado autoassinado do servidor pela impressão digital; essa impressão é
+informação pública, fica armazenada localmente e não é transmitida a terceiros.</p>
+
+<h2>Credenciais</h2>
+<p>O token de sincronização é armazenado localmente com proteção fornecida pela
+plataforma (criptografia respaldada pelo Android Keystore no Android e DPAPI por
+usuário no Windows) e é enviado apenas ao servidor de sync configurado, no
+cabeçalho <code>x-lume-sync-token</code>.</p>
+<p>O registro de atividade interno do app evita armazenar títulos de tarefas,
+títulos de notas, corpos de notas, caminhos de arquivos locais, payloads brutos
+de notificação e valores do token de sync.</p>
+
+<h2>Notificações</h2>
+<p>O Curió usa permissões de notificação local para mostrar lembretes de tarefas
+e de agenda. As notificações são agendadas no próprio dispositivo. O Curió não
+envia o conteúdo das notificações a nenhum serviço de notificação de terceiros.</p>
+
+<h2>Compartilhamento de dados</h2>
+<p>O Curió não vende dados do usuário e não compartilha dados do usuário com
+serviços de publicidade, analytics ou marketing.</p>
+
+<h2>Exclusão de dados</h2>
+<p>O usuário pode excluir tarefas e notas dentro do app. Se a sincronização
+estiver ativa, marcadores de exclusão podem ser enviados ao servidor de sync
+configurado para que outros dispositivos removam os mesmos registros. Os dados
+armazenados em um servidor auto-hospedado devem ser excluídos desse servidor ou
+do seu volume Docker pelo operador do servidor.</p>
+
+<h2>Permissões sensíveis</h2>
+<p>Para a Segurança dos dados do Google Play e os campos de privacidade da
+Microsoft Store: o app armazena notas, tarefas e conteúdo de
+calendário/lembretes fornecidos pelo usuário; transmite esse conteúdo apenas
+quando o usuário configura a sincronização; o tráfego de sync vai para um
+servidor configurado pelo usuário, não para um serviço de analytics ou
+publicidade operado pelo desenvolvedor; e as permissões de notificação e de
+alarme exato são usadas para lembretes visíveis ao usuário.</p>
+
+<h2>Contato</h2>
+<p>Dúvidas sobre privacidade ou sobre este documento:
+<a href="mailto:curioappbr@gmail.com">curioappbr@gmail.com</a></p>
+
+<footer>
+  <p class="muted">Curió é software livre e de código aberto (licença GPL-3.0).
+  Código-fonte: <a href="https://github.com/homi-lindo/curio">github.com/homi-lindo/curio</a></p>
+</footer>
+</div>
+</body>
+</html>
